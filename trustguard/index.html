@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="TrustGuard deployment request tracking and cloud security overview.">
+<meta name="theme-color" content="#0B1120">
+<title>TrustGuard — Cloud Operations</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('tg-theme')==='light'?'light':'dark'}catch(e){}</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar" aria-label="Primary">
+    <div class="brand"><span class="logo" aria-hidden="true">TG</span><span class="lbl">TrustGuard</span></div>
+    <nav id="nav" aria-label="Main"></nav>
+    <button class="btn ghost collapse" id="collapse" type="button" aria-expanded="true" aria-label="Collapse sidebar">«</button>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="col">
+    <header class="topbar">
+      <button class="btn outline menu" id="menu" type="button" aria-expanded="false" aria-controls="sidebar">Menu</button>
+      <div><div class="crumbs" id="crumbs"></div><h1 id="title"></h1></div>
+      <div class="grow"></div>
+      <div class="auth-actions" id="auth-actions" hidden>
+        <span class="muted sm" id="auth-user"></span>
+        <button class="btn outline sm" id="logout" type="button">Sign out</button>
+      </div>
+      <button class="btn outline" id="theme" type="button"></button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<dialog id="dlg" aria-labelledby="dlg-t" aria-describedby="dlg-b">
+  <h2 id="dlg-t"></h2><p id="dlg-b" class="muted"></p>
+  <div class="row end"><button class="btn outline" id="dlg-no" type="button">Cancel</button><button class="btn danger" id="dlg-ok" type="button"></button></div>
+</dialog>
+<noscript><p style="padding:16px">TrustGuard needs JavaScript enabled.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
